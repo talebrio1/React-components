@@ -1,0 +1,29 @@
+.accordian-container{
+    width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+}
+
+.accordian-item{
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.accordian-question {
+   display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.accordian-btn{
+    background-color: Orange;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 10px;
+    margin: 10px auto;
+    transform: translatex(100%);
+}
