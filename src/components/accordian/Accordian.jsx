@@ -30,7 +30,7 @@ const Accordian = () => {
         Enable Multi-Select
       </button>
      {
-        accordianData.map((item) => {
+        accordianData.map((item) => { 
           return (
             <div className="accordian-item" key={item.id}>
               <div className="accordian-question">
